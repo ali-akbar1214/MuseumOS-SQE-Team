@@ -39,6 +39,9 @@ The release decision is **RELEASE**. Every exit criterion (`EC-1`..`EC-5`), offl
 
 - **Business Rules & Roles:** Year `null || (int && 1800..2100)`; Price `null || (finite && >= 0)`; Publish `validated && trim(name).length > 0 && categoryId !== null`; Transition `draft -> validated -> published` (`validated -> draft` is intentionally allowed by spec as editorial un-validation when not publishing; `published -> draft/validated` rejected `400`). **Roles:** `viewer` (`exhibit:read` only), `curator` (`exhibit:read`, `exhibit:write`), `admin` (`exhibit:validate` + all permissions).
 - **Environment & Safe Isolation:** Windows 11 (`12th Gen Intel Core i5-12450HX`, `23.7 GB` RAM), Node.js `v26.5.0`, pnpm `10.33.2`, Docker Engine `29.8.1`, PostgreSQL `16-alpine` (`museumos_sqe_test`), NestJS `11.1.19`, Prisma `6.19.3`. Setup & reset: `scripts/team/reset-sqe-test-db.ps1` strictly validates target DB name `museumos_sqe_test`.
+- **Course Google Sheet Registration (Section C, Row 9):** Registered under **`24i-3030`**, **`24i-3079`**, **`24i-3114`** pointing to upstream `https://github.com/akolit/MuseumOS`:
+
+![SQE Final Project Registration — Section C, Row 9 (24i-3030, 24i-3079, 24i-3114, akolit/MuseumOS)](assets/google-sheet-registration.jpg)
 
 <!-- PAGEBREAK -->
 
